@@ -7,7 +7,7 @@ print("=== Piedra, Papel o Tijera ===")
 print("Escribe 'salir' para terminar.\n")
 
 while True:
-    jugador = input("Elige piedra, papel o tijera: ").strip().lower()
+    jugador = input("Elige piedra, papel, tijera o Salir para terminar el juego: ").strip().lower()
 
     if jugador == "salir":
         print("¡Gracias por jugar!")
